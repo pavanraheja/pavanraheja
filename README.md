@@ -22,7 +22,7 @@ I've built and run a fleet of agents across five live venues, and the discipline
 
 | Repo | What it is |
 |---|---|
-| **[alphagrid-orchestrator](https://github.com/pavanraheja/alphagrid-orchestrator)** | The production pattern for safely deploying autonomous systems that act on real resources — risk guardian, kill switch, staged-promotion gates. Start here. |
+| **[alphagrid-orchestrator](https://github.com/pavanraheja/alphagrid-orchestrator)** | The production pattern for safely deploying autonomous systems that act on real resources — risk guardian, kill switch, staged-promotion gates, and 19 replay scenarios (4 from real incidents) run on every push. Start here. |
 | **[content-research-agent](https://github.com/pavanraheja/content-research-agent)** | Multi-step Claude agents running content research end to end. Said no to RAG — a structured prompt was enough. |
 | **[dubai-re-intelligence](https://github.com/pavanraheja/dubai-re-intelligence)** | Live Q&A over real 2026 Dubai Land Department sales — answers from the data, or refuses and says why. 85% on an independent eval at first contact. [Live demo](https://dubai-re-intelligence-seven.vercel.app) |
 
